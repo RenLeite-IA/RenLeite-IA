@@ -14,7 +14,7 @@ Eu sou **Renata Leite**.
 
 Sou fundadora de uma agência especializada em automação, gestão e IA no atendimento para empresas B2B. Nossa equipe ajuda empresas que precisam agilizar o atendimento, organizar a operação comercial e vender mais, com processos claros, tecnologia e IA aplicada ao dia a dia.
 
-Atuo como **Dev** dentro da agência: construo os fluxos, as integrações e as automações, e coloco a IA para trabalhar no atendimento, na qualificação e no acompanhamento comercial. Além disso, atualmente trabalho em empresas de **SaaS**, auxiliando o setor comercial.
+Atuo como **Dev**: construo os fluxos, as integrações e as automações, e coloco a IA para trabalhar no atendimento, na qualificação e no acompanhamento comercial. Além disso, atualmente trabalho em empresas de **SaaS**, auxiliando o setor comercial.
 
 Estudo **Análise e Desenvolvimento de Sistemas** no Centro Universitário Celso Lisboa e **Banco de Dados** no SENAI, com foco em SQL, modelagem de dados, estatística, Python e análise de dados.
 
