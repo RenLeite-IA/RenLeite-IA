@@ -12,17 +12,15 @@ Eu sou **Renata Leite**.
 
 ## Sobre mim
 
-Sou uma **eu-gência**: uma agência de uma pessoa só, focada em ajudar empresas B2B a vender mais e atender mais rápido, com automação, gestão e IA no atendimento.
+Sou fundadora de uma agência especializada em automação, gestão e IA no atendimento para empresas B2B. Nossa equipe ajuda empresas que precisam agilizar o atendimento, organizar a operação comercial e vender mais, com processos claros, tecnologia e IA aplicada ao dia a dia.
 
-Atuo como **Dev** dentro desse serviço: construo os fluxos, as integrações e as automações, e coloco a IA para trabalhar no atendimento, na qualificação e no acompanhamento comercial. Além disso, atualmente trabalho em empresas de **SaaS**, auxiliando o setor comercial.
-
-Meu trabalho é para empresas B2B que procuram e precisam de automação, gestão e IA no atendimento para agilizar processos e vender mais, sem perder o cuidado com cada cliente.
+Atuo como **Dev** dentro da agência: construo os fluxos, as integrações e as automações, e coloco a IA para trabalhar no atendimento, na qualificação e no acompanhamento comercial. Além disso, atualmente trabalho em empresas de **SaaS**, auxiliando o setor comercial.
 
 Estudo **Análise e Desenvolvimento de Sistemas** no Centro Universitário Celso Lisboa e **Banco de Dados** no SENAI, com foco em SQL, modelagem de dados, estatística, Python e análise de dados.
 
 <br>
 
-## O que eu faço
+## O que fazemos
 
 - **Automação de atendimento:** fluxos de conversa, chatbots e agentes de IA que atendem, qualificam e encaminham
 - **CRM e gestão comercial:** organização de funil, automações de CRM e rotinas comerciais que não dependem de planilha solta
@@ -42,7 +40,7 @@ Estudo **Análise e Desenvolvimento de Sistemas** no Centro Universitário Celso
 
 <br>
 
-**Também uso no dia a dia:** n8n · Make · Zapier · Notion · Netlify · Claude Code · Playwright · REST API · Webhooks · HubSpot · RD Station · Kommo · Pipedrive
+**Também usamos no dia a dia:** n8n · Make · Zapier · Notion · Netlify · Claude Code · Playwright · REST API · Webhooks · HubSpot · RD Station · Kommo · Pipedrive
 
 <br>
 
