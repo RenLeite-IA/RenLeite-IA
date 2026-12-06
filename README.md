@@ -4,7 +4,7 @@
 
 Eu sou **Renata Leite**.
 
-**CRM · Automação · Dados · IA**
+**Dev · Automação · IA no atendimento · CRM & B2B**
 
 </div>
 
@@ -12,11 +12,23 @@ Eu sou **Renata Leite**.
 
 ## Sobre mim
 
-Transformo rotina comercial em fluxo organizado: do primeiro contato no WhatsApp ao CRM, do n8n ao Claude, cada ferramenta tem seu lugar no fluxo certo.
+Sou uma **eu-gência**: uma agência de uma pessoa só, focada em ajudar empresas B2B a vender mais e atender mais rápido, com automação, gestão e IA no atendimento.
 
-Trabalho com comercial B2B na **SocialHub** e na **Mondrí**, com prospecção, qualificação, reuniões, propostas, negociação e fechamento, além de automações de CRM, scripts de vendas, treinamento de SDR e documentação de processos. Na Mondrí, trabalho com **MondríKM** e **MondríPro**, para gestão de custos, precificação e operações de transporte e frota.
+Atuo como **Dev** dentro desse serviço: construo os fluxos, as integrações e as automações, e coloco a IA para trabalhar no atendimento, na qualificação e no acompanhamento comercial. Além disso, atualmente trabalho em empresas de **SaaS**, auxiliando o setor comercial.
+
+Meu trabalho é para empresas B2B que procuram e precisam de automação, gestão e IA no atendimento para agilizar processos e vender mais, sem perder o cuidado com cada cliente.
 
 Estudo **Análise e Desenvolvimento de Sistemas** no Centro Universitário Celso Lisboa e **Banco de Dados** no SENAI, com foco em SQL, modelagem de dados, estatística, Python e análise de dados.
+
+<br>
+
+## O que eu faço
+
+- **Automação de atendimento:** fluxos de conversa, chatbots e agentes de IA que atendem, qualificam e encaminham
+- **CRM e gestão comercial:** organização de funil, automações de CRM e rotinas comerciais que não dependem de planilha solta
+- **Integrações e APIs:** n8n, Make, Zapier, REST API e webhooks ligando WhatsApp, CRM, sites e ferramentas
+- **IA aplicada ao comercial:** prospecção com IA, análise de reuniões e organização de informações para vender melhor
+- **Sites e landing pages:** HTML, CSS, JavaScript e React, com integração a CRM e analytics
 
 <br>
 
@@ -42,18 +54,6 @@ Site de ajuda com segurança digital: lições sobre golpes, detector de mensage
 - 🔗 Site ao vivo: https://conectseguro.netlify.app/
 - 📁 Repositório: [conecta-seguro](https://github.com/RenLeite-IA/conecta-seguro)
 - 🛠️ HTML, CSS, JavaScript, Google Forms, Apps Script
-
-### 🤖 Laudo AI
-IA para peritos criarem ou editarem laudos, com atendimento por WhatsApp.
-
-- 📁 Repositório: [laudo-ai](https://github.com/RenLeite-IA/laudo-ai)
-- 🛠️ HTML, Claude Code, n8n, WhatsApp, Make
-
-### 🍽️ Venne Gastronomia
-Site para restaurante de gastronomia mediterrânea na Ilha da Gigóia, Barra da Tijuca, com pedidos e reservas por WhatsApp.
-
-- 📁 Repositório: [vennegastronomia](https://github.com/RenLeite-IA/vennegastronomia)
-- 🛠️ HTML, CSS, JavaScript
 
 ### 💼 Meu portfólio
 Site pessoal com serviços de atendimento inteligente, CRM, chatbot, IA e landing pages.
