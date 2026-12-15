@@ -14,7 +14,7 @@ Eu sou **Renata Leite**.
 
 Sou fundadora de uma agência especializada em automação, gestão e IA no atendimento para empresas B2B. Nossa equipe ajuda empresas que precisam agilizar o atendimento, organizar a operação comercial e vender mais, com processos claros, tecnologia e IA aplicada ao dia a dia.
 
-Atuo como **Dev**: construo os fluxos, as integrações e as automações, e coloco a IA para trabalhar no atendimento, na qualificação e no acompanhamento comercial. Além disso, atualmente trabalho em empresas de **SaaS**, auxiliando o setor comercial.
+Atuo como **Dev** dentro da agência: construo os fluxos, as integrações e as automações, e coloco a IA para trabalhar no atendimento, na qualificação e no acompanhamento comercial. Além disso, atualmente trabalho em empresas de **SaaS**, auxiliando o setor comercial.
 
 Estudo **Análise e Desenvolvimento de Sistemas** no Centro Universitário Celso Lisboa e **Banco de Dados** no SENAI, com foco em SQL, modelagem de dados, estatística, Python e análise de dados.
 
@@ -41,6 +41,31 @@ Estudo **Análise e Desenvolvimento de Sistemas** no Centro Universitário Celso
 <br>
 
 **Também usamos no dia a dia:** n8n · Make · Zapier · Notion · Netlify · Claude Code · Playwright · REST API · Webhooks · HubSpot · RD Station · Kommo · Pipedrive
+
+<br>
+
+## Cases
+
+### YounesCar
+Assistente com IA para o time comercial de uma concessionária. Qualifica o lead, apresenta o estoque em tempo real e agenda test-drives automaticamente, tudo integrado ao CRM.
+
+- **-68%** no tempo de resposta
+- **+3x** leads qualificados
+- IA comercial · CRM integrado · WhatsApp API
+
+### Youniq RH
+API oficial + chatbot + IA para a operação comercial e de suporte. CRM integrado para controle de funil e triagem automática de candidatos e empresas parceiras.
+
+- **2 frentes** atendidas: comercial e suporte
+- **+45%** de conversão no funil
+- IA para RH · CRM + funil · API oficial
+
+### Cyrela
+Landing page responsiva integrada ao CRM, com chatbot 24h e disparo automático de propostas personalizadas via WhatsApp. Funil completo, do clique ao contrato.
+
+- **+130%** de conversão na landing page
+- **24/7** de atendimento ativo
+- Landing page · Funil completo · WhatsApp API
 
 <br>
 
